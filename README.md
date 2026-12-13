@@ -11,7 +11,7 @@ I care about useful features, clear documentation, privacy, and software people 
 | Project | What it does |
 |---|---|
 | [BRAIN](https://github.com/CafeConFenix/BRAIN) | A local-first AI assistant for home automation, household management, and knowledge workflows. |
-| [DropBuild](https://github.com/CafeConFenix/DropBuild) | An experimental Windows-first desktop assistant that detects projects and helps build executables or Android packages. |
+| [DropBuild](https://github.com/CafeConFenix/DropBuild) | An experimental Windows-first desktop assistant that detects projects and helps build executables or Android packages ([v2.0.1 release](https://github.com/CafeConFenix/DropBuild/releases/tag/v2.0.1)). |
 | [MegaMixer](https://github.com/CafeConFenix/MegaMixer) | Per-application audio routing and mixing for Windows. |
 | [OmniUpdate](https://github.com/CafeConFenix/OmniUpdate) | A Windows utility for managing software and system updates. |
 | [Bookfinch](https://github.com/CafeConFenix/Bookfinch) | Search for books across multiple open and public-domain sources. |
