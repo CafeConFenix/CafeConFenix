@@ -2,7 +2,7 @@
 
 **Independent Software Developer · Desktop Applications · AI · Automation**
 
-I build practical software that solves real-world problems: local-first AI, Windows utilities, productivity tools, and hardware integrations.
+I build practical software that solves real-world problems: local-first AI, Windows utilities, productivity tools, web apps, and hardware integrations.
 
 I care about useful features, clear documentation, privacy, and software people can actually use.
 
@@ -10,22 +10,23 @@ I care about useful features, clear documentation, privacy, and software people 
 
 | Project | What it does |
 |---|---|
-| [BRAIN](https://github.com/CafeConFenix/BRAIN) | A local-first AI assistant exploring home automation, household management, and energy workflows. |
+| [BRAIN](https://github.com/CafeConFenix/BRAIN) | A local-first AI assistant for home automation, household management, and knowledge workflows. |
+| [DropBuild](https://github.com/CafeConFenix/DropBuild) | An experimental Windows-first desktop assistant that detects projects and helps build executables or Android packages. |
 | [MegaMixer](https://github.com/CafeConFenix/MegaMixer) | Per-application audio routing and mixing for Windows. |
-| [OmniUpdate](https://github.com/CafeConFenix/OmniUpdate) | A Windows utility for managing software updates. |
-| [Buscador de Oposiciones](https://github.com/CafeConFenix/buscador-oposiciones) | Find public-sector examination opportunities and related information in Spain. |
-| [Bookfinch](https://github.com/CafeConFenix/Bookfinch) | Discover and search for books across multiple sources. |
+| [OmniUpdate](https://github.com/CafeConFenix/OmniUpdate) | A Windows utility for managing software and system updates. |
+| [Bookfinch](https://github.com/CafeConFenix/Bookfinch) | Search for books across multiple open and public-domain sources. |
+| [Buscador de Oposiciones](https://github.com/CafeConFenix/buscador-oposiciones) | A free Spanish-language service for finding public-sector examination opportunities. |
 
 ## 🛠️ More projects
 
-- [TidyFolder](https://github.com/CafeConFenix/TidyFolder) — Organize files and keep folders tidy.
-- [Feather-Win](https://github.com/CafeConFenix/Feather-Win) — Windows optimization and maintenance utilities.
-- [ManitasFacil](https://github.com/CafeConFenix/ManitasFacil) — Practical DIY and home-improvement guidance.
-- [Perifericos](https://github.com/CafeConFenix/Perifericos) — Experiments and tools for hardware and peripheral control.
+- [TidyFolder](https://github.com/CafeConFenix/TidyFolder) — Organize files by type and document topic, with preview and undo.
+- [Feather-Win](https://github.com/CafeConFenix/Feather-Win) — Portable Windows health checks and maintenance utilities.
+- [ManitasFacil](https://github.com/CafeConFenix/ManitasFacil) — A practical DIY and home-improvement guide ([open the web app](https://cafeconfenix.github.io/ManitasFacil/)).
+- [Perifericos](https://github.com/CafeConFenix/Perifericos) — A Rust desktop app for experimenting with supported mouse, headset, and keyboard controls.
 
 ## 💻 Technologies & interests
 
-- **Languages:** Python, Rust, JavaScript, HTML, CSS
+- **Languages:** Python, Rust, Go, JavaScript, HTML, CSS
 - **Areas:** Windows desktop software, local AI and LLMs, automation, smart home, audio, and hardware integration
 - **Principles:** Privacy-conscious design, practical tools, maintainability, and clear documentation
 
